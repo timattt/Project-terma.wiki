@@ -15,6 +15,12 @@
 # Сущности:
 <a href="https://ibb.co/tZvzqPM"><img src="https://i.ibb.co/Q8TkPjF/ENTITIES-CLASSES.jpg" alt="ENTITIES-CLASSES" border="0" /></a>
 
+# Кодировка уровня:
+## Level header:
+<a href="https://ibb.co/J2PHBSm"><img src="https://i.ibb.co/BjRBzYc/P00831-122151.jpg" alt="P00831-122151" border="0" /></a>
+## Room header:
+<a href="https://ibb.co/9yXwHLZ"><img src="https://i.ibb.co/kqn32fm/P00830-150516.jpg" alt="P00830-150516" border="0" /></a>
+
 # Инвентарь:
 <a href="https://ibb.co/Tcr88fs"><img src="https://i.ibb.co/CBW77cf/INVENTORY-CLASSES.jpg" alt="INVENTORY-CLASSES" border="0" /></a>
 <a href="https://ibb.co/Ch11btT"><img src="https://i.ibb.co/9s88bvC/INVENTORY-SCENE.jpg" alt="INVENTORY-SCENE" border="0" /></a>
