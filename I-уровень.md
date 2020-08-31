@@ -5,3 +5,7 @@
 <a href="https://ibb.co/2d9RHyw"><img src="https://i.ibb.co/7KfBLXH/lvl1-temp.png" alt="lvl1-temp" border="0" /></a>
 # Способности:
 <a href="https://ibb.co/6B41yrS"><img src="https://i.ibb.co/k1h9G5T/PROTOTYPE-LEVEL-ABILITIES.jpg" alt="PROTOTYPE-LEVEL-ABILITIES" border="0" /></a>
+
+# Рисунки
+<img src="https://i.ibb.co/wddqYW9/1-HMx-ULzm-NZM7z-Pt-I988-T1dg.jpg" alt="1-HMx-ULzm-NZM7z-Pt-I988-T1dg" border="0" /></a>
+<a href="https://ibb.co/SnJP5VT"><img src="https://i.ibb.co/Z8NVGcs/Limbo-1600x1200.jpg" alt="Limbo-1600x1200" border="0" /></a>
